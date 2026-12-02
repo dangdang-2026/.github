@@ -123,7 +123,7 @@
 
 ### 사진 한 장이면 먹은 음식 후보를 찾아 줘요
 
-한식 150종을 배운 AI가 음식 후보를 보여 주고,<br/>
+한식 155종을 배운 AI가 음식 후보를 보여 주고,<br/>
 맞는지 직접 확인한 뒤에 저장돼요.<br/>
 사진 없이 이름으로 적어도 괜찮아요.
 
@@ -221,7 +221,7 @@ AI 사진 기능도 따로 동의받아요.
 
 <img src="https://skillicons.dev/icons?i=py,fastapi,pytorch&theme=light" alt="Python, FastAPI, PyTorch" />
 
-<sub>ONNX Runtime (한식 150종 분류) · OpenAI API (당당이 챗봇 · 물어볼 것 정리)</sub>
+<sub>ONNX Runtime (한식 155종 분류) · OpenAI API (당당이 챗봇 · 물어볼 것 정리)</sub>
 
 <br/>
 <br/>
